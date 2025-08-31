@@ -23,7 +23,8 @@ Update and install required system packages:
 sudo apt update && sudo apt install python3 python3-pip python3-venv -y
 sudo apt install git -y
 sudo apt install poppler-utils -y   # Required for PDF/image processing
------------------------------------------------------------------------------
+```
+---
 Setup Virtual Environment
 ```
 python3 -m venv venv
@@ -56,7 +57,7 @@ Test Your API Key (Optionat)
   python3 test.py
   ```
 - If the script runs successfully, your API key is valid and ready to use.
-----------------------------------------------------------------------------
+---
 Run the Application
 - Run the app (default port 8501):
 ```
@@ -74,7 +75,7 @@ streamlit run app.py --server.port 8501 --server.enableCORS false
   - Tell me about the Resume → Get evaluation of strengths & weaknesses.
   - Get Keywords → Extract key skills and keywords.
   - Percentage Match → Get match % + missing keywords + final thoughts.
----------------------------------------------------------------------------
+---
 Technologies Used
 - Python
 - Streamlit

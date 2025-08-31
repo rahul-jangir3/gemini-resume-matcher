@@ -1,17 +1,13 @@
-# ATS Resume Scanner
+# Gemini Resume ATS Scanner
 
-This is a **Streamlit-based web application** for an Applicant Tracking System (ATS) Resume Scanner.  
-It allows users to upload a PDF resume and a job description, then provides multiple analyses such as keyword extraction, match percentage, and strengths/weaknesses.
+A **Python + Streamlit web application** powered by **Google Gemini API** that helps users optimize their resumes for Applicant Tracking Systems (ATS).  
 
----
+Upload your **resume (PDF)** and a **job description**, and the app will:  
+- Highlight **missing keywords & skills**  
+- Calculate **ATS match percentage**  
+- Provide **strengths, weaknesses, and suggestions**  
 
-## ✨ Features
-
-- **Upload PDF Resume**: Upload your resume in `.pdf` format.
-- **Input Job Description**: Paste or type in a job description.
-- **Resume Insights**: Get evaluation of candidate profile vs job description.
-- **Get Keywords**: Extract necessary skills/keywords (JSON output).
-- **Match Percentage**: Shows % match, missing keywords, and final recommendations.
+This tool is designed to make resumes **job-ready** and improve chances of passing ATS filters.  
 
 ---
 
@@ -24,7 +20,9 @@ sudo apt update && sudo apt install python3 python3-pip python3-venv -y
 sudo apt install git -y
 sudo apt install poppler-utils -y   # Required for PDF/image processing
 ```
+
 ---
+
 Setup Virtual Environment
 ```
 python3 -m venv venv
@@ -45,7 +43,9 @@ Add the following:
 ```
 GOOGLE_API_KEY = "<your_api_key_here>"
 ```
+
 ---
+
 Test Your API Key (Optionat)
 - If you face API errors (like invalid API key), use the included test.py script to verify your key:
 - Open test.py and replace the placeholder with your API key:
@@ -57,7 +57,9 @@ Test Your API Key (Optionat)
   python3 test.py
   ```
 - If the script runs successfully, your API key is valid and ready to use.
+
 ---
+
 Run the Application
 - Run the app (default port 8501):
 ```
@@ -75,7 +77,9 @@ streamlit run app.py --server.port 8501 --server.enableCORS false
   - Tell me about the Resume → Get evaluation of strengths & weaknesses.
   - Get Keywords → Extract key skills and keywords.
   - Percentage Match → Get match % + missing keywords + final thoughts.
+
 ---
+
 Technologies Used
 - Python
 - Streamlit
